@@ -1,0 +1,23 @@
+body {
+  background-color: grey;
+  font-family: cursive;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#app {
+  background-color: black;
+  color: white;
+  border-radius: 10px;
+  padding: 20px 30px;
+}
+
+.freelancer {
+  border: 2px solid white;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
